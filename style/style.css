@@ -1,0 +1,366 @@
+.header {
+    margin-top: 28px;
+    display: block;
+    margin-right: 120px;
+
+}
+
+
+.header-block{
+    position: relative;
+    
+}
+
+.header-list {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 34px;
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    position: fixed;
+    right: 8.7%;
+    top: 2.5%;
+    font-size: 14px;
+    z-index: 1;
+    width: 100%;
+}
+
+.header-item {
+    color: black;
+}
+
+.main {
+    margin-top: 95px;
+}
+
+.main-block {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    position: relative;
+}
+
+
+
+.title {
+    font-size: 55px;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    line-height: 60px;
+}
+
+.paragraph {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    max-width: 460px;
+    color: #222222;
+    letter-spacing: 0px;
+}
+
+
+.right-block {
+    display: grid;
+    justify-self: end;
+
+}
+
+.left-block {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: start;
+    padding-top: 65px;
+    gap: 50px;
+
+}
+
+
+.main-button {
+    background-color: #24B47E;
+    min-width: 180px;
+    min-height: 50px;
+    border-radius: 4px;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    text-align: center;
+     cursor: pointer;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    z-index: 1;
+    position: relative;
+    
+}
+
+.main-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #319E75;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+  z-index: -1;
+}
+
+.main-button:hover::before {
+  transform: scaleX(1);
+}
+
+.main-button:hover {
+  color: white;
+}
+
+
+.paragraph-main {
+    padding-top: 43px;
+}
+
+.main-block::after {
+    content: url(/img/bike-fix.png);
+    position: absolute;
+    left: 20.5%;
+    top: 25.5%;
+}
+
+.author {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    padding-top: 120px;
+    font-size: 18px;
+    line-height: 18px;
+}
+
+.name-author {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.line {
+    background-color: #D7D4D4;
+    width: 132px;
+    height: 2px;
+}
+
+.quote {
+    margin-top: 120px;
+}
+
+.main-quote {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.title-quote {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 34px;
+    color: #151515;
+    line-height: 44px;
+    max-width: 470px;
+
+}
+
+
+.right-quote {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.under-quote {
+    margin-top: auto;
+}
+
+.author-quote {
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    padding-bottom: 6px;
+    line-height: 32px;
+    color: #151515;
+}
+
+.author-description {
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    line-height: 28px;
+    color: #222222;
+}
+
+.road {
+    margin-top: 120px;
+}
+
+.image-block {
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+
+.paragraph-road {
+    padding-top: 45px;
+    padding-bottom: 80px;
+}
+
+.image-block::after {
+    content: url(/img/Rectangle\ 5.png);
+    position: absolute;
+    bottom: 4%;
+}
+
+.arrow-block {
+    margin-top: 50px;
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+
+.arrow {
+    position: absolute;
+    top: 30%;
+    left: 1.5%;
+}
+
+.arrow-block::after {
+    content: url(/img/Vector\ \(6\).png);
+    position: absolute;
+    top: 30%;
+    left: 7%;
+}
+
+.bikes {
+    margin-top: 120px;
+    margin-right: 120px;
+}
+
+
+.bike-text {
+    display: flex;
+    min-width: 100%;
+}
+
+
+
+.type-bike {
+    display: flex;
+    justify-content: end;
+    align-items: flex-end;
+    gap: 40px;
+    margin-left: auto;
+}
+
+
+.type-item {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    opacity: 50%;
+}
+
+.type-item:first-child {
+    color: #151515;
+    opacity: 100%;
+    font-weight: 600;
+}
+
+.images-bike {
+    display: flex;
+    gap: 80px;
+    margin-top: 140px;
+}
+
+.name-bike {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 22px;
+    padding-top: 40px;
+}
+
+.training {
+    margin-top: 210px;
+    margin-bottom: 195px;
+}
+
+.main-training {
+    display: grid;
+    grid-template-columns: 1fr auto;
+
+}
+
+
+.text-training {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.under-paragraph {
+    display: flex;
+    margin-top: auto;
+    gap: 30px;
+}
+
+.right-training {
+    margin-right: 120px;
+}
+
+.training-description {
+    padding-top: 45px;
+}
+
+.under {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+
+}
+
+
+
+.email {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 27.98px;
+    border: 1px solid #C7C7C780;
+    border-radius: 4px;
+    min-width: 360px;
+    min-height: 50px;
+    margin-top: 50px;
+    padding-left: 20px;
+}
+
+.copyright {
+    margin-top: 100px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #CFCFCF;
+    line-height: 19.59px;
+    margin-bottom: 100px;
+}
+
+.title-footer {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+
+}
+
